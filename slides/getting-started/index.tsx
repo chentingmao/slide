@@ -12,7 +12,7 @@ import {
 import type { CSSProperties, ReactNode } from 'react';
 
 export const design: DesignSystem = {
-  palette: { bg: '#ffffff', text: '#0a0a0a', accent: '#de3b3d' },
+  palette: { bg: '#101216', text: '#f2f3f5', accent: '#ff6266' },
   fonts: {
     display:
       '"Geist Variable", Geist, -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif',
@@ -23,24 +23,24 @@ export const design: DesignSystem = {
 };
 
 const ink = {
-  text: '#0a0a0a',
-  soft: '#404040',
-  muted: '#6b6b6b',
-  dim: '#a3a3a3',
-  rule: '#e4e4e4',
-  hairline: '#ececec',
-  panel: '#f7f7f7',
-  muted2: '#efefef',
-  accent: '#de3b3d',
-  accentSoft: 'rgba(222, 59, 61, 0.1)',
-  mint: '#1f9e6e',
-  emerald: '#10b981',
+  text: '#f2f3f5',
+  soft: '#c3c7cf',
+  muted: '#969daa',
+  dim: '#737b89',
+  rule: '#343943',
+  hairline: '#292e37',
+  panel: '#1a1e25',
+  muted2: '#292e37',
+  accent: '#ff6266',
+  accentSoft: 'rgba(255, 98, 102, 0.16)',
+  mint: '#54d6a0',
+  emerald: '#34d399',
   inspect: '#3b82f6',
   guide: '#06b6d4',
   laser: '#ef4444',
-  kw: '#b3383a',
-  str: '#8a6a24',
-  num: '#1f8a63',
+  kw: '#ff777b',
+  str: '#e7bd69',
+  num: '#54d6a0',
 };
 
 const font = {
@@ -50,12 +50,12 @@ const font = {
 };
 
 const shadow = {
-  edge: '0 0 0 1px rgba(0, 0, 0, 0.06), 0 1px 0 rgba(0, 0, 0, 0.025)',
-  floating: '0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px -8px rgba(0, 0, 0, 0.1)',
+  edge: '0 0 0 1px rgba(0, 0, 0, 0.28), 0 1px 0 rgba(0, 0, 0, 0.18)',
+  floating: '0 1px 2px rgba(0, 0, 0, 0.24), 0 8px 24px -8px rgba(0, 0, 0, 0.35)',
   window:
-    '0 0 0 1px rgba(0, 0, 0, 0.07), 0 1px 2px rgba(0, 0, 0, 0.04), 0 12px 32px -12px rgba(0, 0, 0, 0.12)',
+    '0 0 0 1px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.24), 0 12px 32px -12px rgba(0, 0, 0, 0.4)',
   overlay:
-    '0 0 0 1px rgba(0, 0, 0, 0.08), 0 8px 28px -4px rgba(0, 0, 0, 0.14), 0 24px 64px -12px rgba(0, 0, 0, 0.16)',
+    '0 0 0 1px rgba(0, 0, 0, 0.35), 0 8px 28px -4px rgba(0, 0, 0, 0.14), 0 24px 64px -12px rgba(0, 0, 0, 0.16)',
 };
 
 const EASE = 'cubic-bezier(0.22, 1, 0.36, 1)';
@@ -194,7 +194,7 @@ const css = `
   @keyframes cm-ph { 0%, 100% { opacity: 1; } 1%, 99% { opacity: 0; } }
   @keyframes cm-focus {
     0%, 100% { border-color: ${ink.rule}; box-shadow: 0 0 0 0 transparent; }
-    2%, 98% { border-color: rgba(10, 10, 10, 0.4); box-shadow: 0 0 0 ${u(2)}px ${ink.accentSoft}; }
+    2%, 98% { border-color: rgba(242, 243, 245, 0.45); box-shadow: 0 0 0 ${u(2)}px ${ink.accentSoft}; }
   }
   .cm-cursor { animation-name: cm-cursor; animation-duration: 0.7s; animation-delay: 2.4s; }
   .cm-btn { opacity: 0.45; animation-name: cm-btn; animation-duration: 0.8s; animation-timing-function: linear; animation-delay: 2.9s; }
@@ -229,7 +229,7 @@ const css = `
   @keyframes st-row-2 { 0%, 31% { opacity: 0; } 34%, 92% { opacity: 1; } 96%, 100% { opacity: 0; } }
   @keyframes st-row-3 { 0%, 56% { opacity: 0; } 59%, 92% { opacity: 1; } 96%, 100% { opacity: 0; } }
   @keyframes st-key {
-    0%, 3.5%, 6.5%, 28.5%, 31.5%, 53.5%, 56.5%, 100% { transform: none; background: #fff; }
+    0%, 3.5%, 6.5%, 28.5%, 31.5%, 53.5%, 56.5%, 100% { transform: none; background: #1a1e25; }
     5%, 30%, 55% { transform: scale(0.9); background: ${ink.muted2}; }
   }
   .st-row-1, .st-row-2, .st-row-3 { animation-duration: 6.4s; animation-iteration-count: infinite; animation-timing-function: ${EASE_OUT}; }
@@ -241,7 +241,7 @@ const css = `
   @keyframes tr-a { 0%, 40% { opacity: 1; transform: none; } 43.5%, 92% { opacity: 0; transform: translateY(-4px); } 92.1% { opacity: 0; transform: translateY(6px); } 97%, 100% { opacity: 1; transform: none; } }
   @keyframes tr-b { 0%, 42% { opacity: 0; transform: translateY(6px); } 47%, 90% { opacity: 1; transform: none; } 93.5%, 100% { opacity: 0; transform: translateY(-4px); } }
   @keyframes tr-key {
-    0%, 38.5%, 41.5%, 88.5%, 91.5%, 100% { transform: none; background: #fff; }
+    0%, 38.5%, 41.5%, 88.5%, 91.5%, 100% { transform: none; background: #1a1e25; }
     40%, 90% { transform: scale(0.9); background: ${ink.muted2}; }
   }
   .tr-a { animation-name: tr-a; }
@@ -922,7 +922,7 @@ const Window = ({
     style={{
       display: 'flex',
       flexDirection: 'column',
-      background: '#fff',
+      background: '#1a1e25',
       borderRadius: 12,
       boxShadow: shadow.window,
       overflow: 'hidden',
@@ -1168,7 +1168,7 @@ const MiniCanvas = ({
       height: 1080 * scale,
       position: 'relative',
       overflow: 'hidden',
-      background: '#fff',
+      background: '#1a1e25',
       color: ink.text,
       ...style,
     }}
@@ -1222,8 +1222,8 @@ const SelectionFrame = ({
     marginTop: -6 * k,
     borderRadius: 2 * k,
     border: `${k}px solid ${ink.inspect}`,
-    background: '#fff',
-    boxShadow: `0 ${k}px ${2 * k}px rgba(0, 0, 0, 0.08)`,
+    background: '#1a1e25',
+    boxShadow: `0 ${k}px ${2 * k}px rgba(0, 0, 0, 0.35)`,
     boxSizing: 'border-box',
   };
   return (
@@ -1547,7 +1547,7 @@ const GhostIcon = ({
       alignItems: 'center',
       justifyContent: 'center',
       borderRadius: u(5),
-      color: active ? ink.text : 'rgba(10, 10, 10, 0.75)',
+      color: active ? ink.text : 'rgba(242, 243, 245, 0.82)',
       background: active ? ink.muted2 : 'transparent',
       opacity: dim ? 0.45 : 1,
       flexShrink: 0,
@@ -1577,8 +1577,8 @@ const TabsMock = ({ items, active }: { items: string[]; active: number }) => (
       height: u(28),
       padding: u(2),
       borderRadius: u(6),
-      background: 'rgba(10, 10, 10, 0.045)',
-      boxShadow: 'inset 0 0 0 1px rgba(10, 10, 10, 0.05)',
+      background: 'rgba(255, 255, 255, 0.045)',
+      boxShadow: 'inset 0 0 0 1px rgba(255, 255, 255, 0.08)',
       boxSizing: 'border-box',
       flexShrink: 0,
     }}
@@ -1594,8 +1594,8 @@ const TabsMock = ({ items, active }: { items: string[]; active: number }) => (
           borderRadius: u(5),
           fontSize: u(12),
           fontWeight: 500,
-          color: i === active ? ink.text : 'rgba(10, 10, 10, 0.55)',
-          background: i === active ? '#fff' : 'transparent',
+          color: i === active ? ink.text : 'rgba(242, 243, 245, 0.6)',
+          background: i === active ? ink.muted2 : 'transparent',
           boxShadow: i === active ? shadow.edge : 'none',
           whiteSpace: 'nowrap',
         }}
@@ -1614,8 +1614,8 @@ const Switcher = ({ index, icons }: { index: number; icons: [IconName, IconName]
       height: u(32),
       padding: u(2),
       borderRadius: u(8),
-      border: '1px solid rgba(10, 10, 10, 0.07)',
-      background: 'rgba(10, 10, 10, 0.04)',
+      border: '1px solid rgba(255, 255, 255, 0.08)',
+      background: 'rgba(255, 255, 255, 0.04)',
       boxSizing: 'border-box',
       flexShrink: 0,
     }}
@@ -1628,7 +1628,7 @@ const Switcher = ({ index, icons }: { index: number; icons: [IconName, IconName]
         width: u(32),
         height: u(32) - 2 - u(4),
         borderRadius: u(6),
-        background: '#fff',
+        background: '#1a1e25',
         boxShadow: shadow.edge,
       }}
     />
@@ -1653,19 +1653,19 @@ const Switcher = ({ index, icons }: { index: number; icons: [IconName, IconName]
 type BtnVariant = 'ghost' | 'secondary' | 'default' | 'brand' | 'outline';
 
 const btnVariants: Record<BtnVariant, CSSProperties> = {
-  ghost: { color: 'rgba(10, 10, 10, 0.75)' },
-  secondary: { background: '#f4f4f4', color: ink.text },
+  ghost: { color: 'rgba(242, 243, 245, 0.82)' },
+  secondary: { background: ink.muted2, color: ink.text },
   default: {
     background: ink.text,
     color: '#fff',
-    boxShadow: 'inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 1px 0 rgba(0, 0, 0, 0.12)',
+    boxShadow: 'inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 1px 0 rgba(0, 0, 0, 0.4)',
   },
   brand: {
     background: ink.accent,
     color: '#fff',
     boxShadow: 'inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 1px 0 rgba(0, 0, 0, 0.16)',
   },
-  outline: { background: '#fff', color: ink.text, border: `1px solid ${ink.rule}` },
+  outline: { background: '#1a1e25', color: ink.text, border: `1px solid ${ink.rule}` },
 };
 
 const Btn = ({
@@ -1709,7 +1709,7 @@ const Kbd = ({ children }: { children: ReactNode }) => (
     style={{
       marginLeft: u(4),
       borderRadius: u(3),
-      background: 'rgba(10, 10, 10, 0.1)',
+      background: 'rgba(255, 255, 255, 0.12)',
       padding: `0 ${u(4)}px`,
       fontFamily: font.mono,
       fontSize: u(9.5),
@@ -1749,9 +1749,9 @@ const AgentBadge = ({ label }: { label: string }) => (
       padding: `0 ${u(6)}px`,
       borderRadius: u(3),
       border: `1px solid ${ink.hairline}`,
-      background: '#fff',
+      background: '#1a1e25',
       fontSize: u(10.5),
-      color: 'rgba(10, 10, 10, 0.85)',
+      color: 'rgba(242, 243, 245, 0.9)',
       whiteSpace: 'nowrap',
       boxSizing: 'border-box',
     }}
@@ -1863,7 +1863,7 @@ const EditorHeader = ({
                 borderBottomLeftRadius: 0,
                 padding: `0 ${u(6)}px`,
                 boxShadow:
-                  'inset 1px 0 0 rgba(0, 0, 0, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 1px 0 rgba(0, 0, 0, 0.16)',
+                  'inset 1px 0 0 rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 1px 0 rgba(0, 0, 0, 0.16)',
               }}
             >
               <Icon name="chevron-down" size={14} />
@@ -1945,7 +1945,7 @@ const Editor = ({
       />
       <div style={{ flex: 1, minHeight: 0, display: 'flex' }}>
         {rail}
-        <div style={{ flex: 1, minWidth: 0, position: 'relative' }}>{children}</div>
+        <div style={{ flex: 1, minWidth: 0, position: 'relative', translate: '11.8px -4.5px' }}>{children}</div>
         {panel}
       </div>
     </div>
@@ -1983,7 +1983,7 @@ const Rail = ({ current = 0, streamFrom }: { current?: number; streamFrom?: numb
           name="grid-2x2"
           size={14}
           stroke={1.75}
-          style={{ color: 'rgba(107, 107, 107, 0.7)' }}
+          style={{ color: 'rgba(150, 157, 170, 0.78)' }}
         />
       </span>
     </div>
@@ -2010,7 +2010,7 @@ const Rail = ({ current = 0, streamFrom }: { current?: number; streamFrom?: numb
               fontSize: u(10),
               fontWeight: 500,
               letterSpacing: '0.06em',
-              color: i === current ? ink.accent : 'rgba(107, 107, 107, 0.7)',
+              color: i === current ? ink.accent : 'rgba(150, 157, 170, 0.78)',
               flexShrink: 0,
             }}
           >
@@ -2022,7 +2022,7 @@ const Rail = ({ current = 0, streamFrom }: { current?: number; streamFrom?: numb
               height: THUMB_H,
               borderRadius: u(4),
               overflow: 'hidden',
-              background: '#fff',
+              background: '#1a1e25',
               boxShadow: i === current ? `0 0 0 2px ${ink.accent}` : `0 0 0 1px ${ink.hairline}`,
               flexShrink: 0,
             }}
@@ -2063,7 +2063,7 @@ const CanvasCard = ({
       borderRadius: u(6),
       boxShadow: shadow.floating,
       overflow: 'hidden',
-      background: '#fff',
+      background: '#1a1e25',
       ...style,
     }}
   >
@@ -2229,7 +2229,7 @@ const control: CSSProperties = {
   height: u(28),
   borderRadius: u(5),
   border: `1px solid ${ink.rule}`,
-  background: '#fff',
+  background: '#1a1e25',
   boxSizing: 'border-box',
   display: 'flex',
   alignItems: 'center',
@@ -2282,7 +2282,7 @@ const NumberShell = ({
           fontSize: u(9.5),
           textTransform: 'uppercase',
           letterSpacing: '0.06em',
-          color: 'rgba(107, 107, 107, 0.8)',
+          color: 'rgba(150, 157, 170, 0.85)',
         }}
       >
         {suffix}
@@ -2341,8 +2341,8 @@ const ToggleGroup = ({
                 : i === items.length - 1
                   ? `0 ${u(5)}px ${u(5)}px 0`
                   : 0,
-            background: on ? ink.text : '#fff',
-            color: on ? '#fff' : 'rgba(10, 10, 10, 0.75)',
+            background: on ? ink.text : ink.panel,
+            color: on ? '#fff' : 'rgba(242, 243, 245, 0.82)',
             position: 'relative',
             zIndex: on ? 1 : 0,
           }}
@@ -2408,19 +2408,7 @@ const TextareaMock = ({
 }) => (
   <div
     className={className}
-    style={{
-      minHeight: u(64),
-      borderRadius: u(6),
-      border: `1px solid ${ink.rule}`,
-      background: '#fff',
-      padding: `${u(8)}px ${u(10)}px`,
-      fontSize: u(12),
-      lineHeight: 1.6,
-      whiteSpace: 'pre-wrap',
-      boxSizing: 'border-box',
-      position: 'relative',
-      ...style,
-    }}
+    style={{ minHeight: u(64), borderRadius: u(6), border: `1px solid ${ink.rule}`, background: '#1a1e25', padding: `${u(8)}px ${u(10)}px`, fontSize: u(12), lineHeight: 1.6, whiteSpace: 'pre-wrap', boxSizing: 'border-box', position: 'relative', ...style, translate: '2.41px -5.72px' }}
   >
     {children}
   </div>
@@ -2428,14 +2416,7 @@ const TextareaMock = ({
 
 const PanelBanner = ({ tab }: { tab: 0 | 1 }) => (
   <div
-    style={{
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'space-between',
-      gap: u(12),
-      padding: `${u(14)}px ${u(14)}px ${u(4)}px`,
-      flexShrink: 0,
-    }}
+    style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: u(12), padding: `${u(14)}px ${u(14)}px ${u(4)}px`, flexShrink: 0, translate: '-4.47px 12.23px' }}
   >
     <span
       style={{ display: 'flex', alignItems: 'center', gap: u(8), fontSize: u(12), fontWeight: 500 }}
@@ -2510,9 +2491,9 @@ const SourceSection = () => (
           padding: `1px ${u(6)}px`,
           borderRadius: u(3),
           border: `1px solid ${ink.hairline}`,
-          background: '#fff',
+          background: '#1a1e25',
           fontSize: u(10.5),
-          color: 'rgba(10, 10, 10, 0.85)',
+          color: 'rgba(242, 243, 245, 0.9)',
           whiteSpace: 'nowrap',
         }}
       >
@@ -2536,7 +2517,7 @@ const EmptySelection = ({ className, style }: { className?: string; style?: CSSP
       ...style,
     }}
   >
-    <Icon name="mouse-pointer" size={32} style={{ color: 'rgba(107, 107, 107, 0.5)' }} />
+    <Icon name="mouse-pointer" size={32} style={{ color: 'rgba(150, 157, 170, 0.6)' }} />
     <div style={{ display: 'flex', flexDirection: 'column', gap: u(6) }}>
       <span style={{ fontSize: u(13), fontWeight: 500 }}>Select an object</span>
       <span style={{ fontSize: u(12), lineHeight: 1.6, color: ink.muted }}>
@@ -2566,8 +2547,8 @@ const ArrangeButton = ({
       border: `1px solid ${ink.rule}`,
       marginLeft: first ? 0 : -1,
       borderRadius: first ? `${u(5)}px 0 0 ${u(5)}px` : last ? `0 ${u(5)}px ${u(5)}px 0` : 0,
-      background: '#fff',
-      color: 'rgba(10, 10, 10, 0.75)',
+      background: '#1a1e25',
+      color: 'rgba(242, 243, 245, 0.82)',
     }}
   >
     <Icon name={name} size={14} />
@@ -2660,7 +2641,7 @@ const SliderMock = ({ pct, animate = false }: { pct: number; animate?: boolean }
         marginLeft: -u(7),
         borderRadius: '50%',
         border: `1px solid ${ink.text}`,
-        background: '#fff',
+        background: '#1a1e25',
         boxShadow: shadow.edge,
         boxSizing: 'border-box',
       }}
@@ -2921,7 +2902,7 @@ const CommentFab = ({ count, panel }: { count: ReactNode; panel?: ReactNode }) =
         padding: `${u(8)}px ${u(12)}px`,
         borderRadius: 999,
         border: `1px solid ${ink.rule}`,
-        background: '#fff',
+        background: '#1a1e25',
         boxShadow: shadow.floating,
         fontSize: u(12),
         fontWeight: 500,
@@ -2940,7 +2921,7 @@ const CommentPanel = ({ delay }: { delay: number }) => (
       width: u(320),
       borderRadius: u(8),
       border: `1px solid ${ink.rule}`,
-      background: '#fff',
+      background: '#1a1e25',
       boxShadow: shadow.overlay,
       transformOrigin: 'bottom right',
       animationDelay: `${delay}s`,
@@ -3036,7 +3017,7 @@ const PreviewCover = () => (
       width: '64%',
       aspectRatio: '16 / 9',
       borderRadius: u(3),
-      background: '#fff',
+      background: '#1a1e25',
       boxShadow: shadow.edge,
       padding: '8%',
       boxSizing: 'border-box',
@@ -3071,7 +3052,7 @@ const AssetCard = ({
     style={{
       borderRadius: u(6),
       border: `1px solid ${ink.rule}`,
-      background: '#fff',
+      background: '#1a1e25',
       boxShadow: shadow.edge,
       overflow: 'hidden',
       display: 'flex',
@@ -3139,7 +3120,7 @@ const AssetsView = () => (
       inset: 0,
       display: 'flex',
       flexDirection: 'column',
-      background: '#fff',
+      background: '#1a1e25',
     }}
   >
     <div
@@ -3205,7 +3186,7 @@ const AssetsView = () => (
           borderRadius: u(6),
           padding: `0 ${u(10)}px`,
           gap: u(8),
-          color: 'rgba(107, 107, 107, 0.7)',
+          color: 'rgba(150, 157, 170, 0.78)',
           fontSize: u(12.5),
         }}
       >
@@ -3327,7 +3308,7 @@ const AssetsView = () => (
             padding: `${u(6)}px ${u(12)}px`,
             borderRadius: u(6),
             border: `1px solid ${ink.rule}`,
-            background: '#fff',
+            background: '#1a1e25',
             boxShadow: shadow.floating,
             fontSize: u(12),
             fontWeight: 500,
@@ -3352,7 +3333,7 @@ const AssetsView = () => (
           padding: `${u(6)}px ${u(10)}px`,
           borderRadius: u(6),
           border: `1px solid ${ink.rule}`,
-          background: '#fff',
+          background: '#1a1e25',
           boxShadow: shadow.overlay,
           fontSize: u(12),
           fontWeight: 500,
@@ -3379,7 +3360,7 @@ const AssetsView = () => (
         width: u(300),
         borderRadius: u(8),
         border: `1px solid ${ink.rule}`,
-        background: '#fff',
+        background: '#1a1e25',
         boxShadow: shadow.floating,
         padding: `${u(12)}px ${u(14)}px`,
         boxSizing: 'border-box',
@@ -3717,7 +3698,7 @@ const Toast = ({ delay }: { delay: number }) => (
       gap: u(12),
       borderRadius: u(8),
       border: `1px solid ${ink.rule}`,
-      background: '#fff',
+      background: '#1a1e25',
       boxShadow: shadow.floating,
       padding: `${u(12)}px ${u(14)}px`,
       boxSizing: 'border-box',
@@ -3793,6 +3774,23 @@ const Cover: Page = () => {
       <Styles />
       <Mark />
       <div
+        aria-hidden="true"
+        style={{
+          position: 'absolute',
+          right: 120,
+          top: 180,
+          width: 540,
+          height: 620,
+          pointerEvents: 'none',
+        }}
+      >
+        <div className="gs gs-bloom" style={{ position: 'absolute', right: 20, top: 0, width: 250, height: 250, borderRadius: 44, background: '#ff6266', opacity: 0.9, transform: 'rotate(9deg)', animationDelay: '0.16s' }} />
+        <div className="gs gs-bloom" style={{ position: 'absolute', left: 12, top: 160, width: 220, height: 300, borderRadius: 36, background: '#f2b84b', opacity: 0.92, transform: 'rotate(-8deg)', animationDelay: '0.25s' }} />
+        <div className="gs gs-bloom" style={{ position: 'absolute', right: 10, top: 300, width: 270, height: 250, borderRadius: 42, background: '#54d6a0', opacity: 0.9, transform: 'rotate(-7deg)', animationDelay: '0.34s' }} />
+        <div className="gs gs-bloom" style={{ position: 'absolute', left: 240, top: 230, width: 190, height: 210, borderRadius: 32, background: '#638bff', opacity: 0.9, transform: 'rotate(11deg)', animationDelay: '0.43s' }} />
+        <div className="gs gs-bloom" style={{ position: 'absolute', left: 185, bottom: 0, width: 120, height: 120, borderRadius: 28, background: '#b28cff', opacity: 0.92, transform: 'rotate(-12deg)', animationDelay: '0.52s' }} />
+      </div>
+      <div
         className="gs gs-rise"
         style={{
           position: 'absolute',
@@ -3808,19 +3806,7 @@ const Cover: Page = () => {
       </div>
       <h1
         className="gs gs-rise"
-        style={{
-          position: 'absolute',
-          left: 120,
-          top: 330,
-          margin: 0,
-          maxWidth: 1500,
-          fontFamily: font.display,
-          fontSize: 'var(--osd-size-hero)',
-          fontWeight: 500,
-          letterSpacing: '-0.04em',
-          lineHeight: 1.02,
-          animationDelay: '0.1s',
-        }}
+        style={{ position: 'absolute', left: 120, top: 330, margin: 0, maxWidth: 1500, fontFamily: font.display, fontSize: 'var(--osd-size-hero)', fontWeight: 500, letterSpacing: '-0.04em', lineHeight: 1.02, animationDelay: '0.1s', translate: '-33.33px -11.22px' }}
       >
         The slide framework
         <br />
@@ -4203,7 +4189,7 @@ const EditPage: Page = () => (
           title="Format"
           icon="paintbrush"
           banner={
-            <div className="gs gs-fade" style={{ animationDelay: '1.65s' }}>
+            <div className="gs gs-fade" style={{ animationDelay: '1.65s', translate: '-0.33px 7.17px' }}>
               <PanelBanner tab={0} />
             </div>
           }
@@ -4356,7 +4342,7 @@ const CommentPage: Page = () => (
             <>
               <Collapsible title="Comment" open>
                 <TextareaMock className="gs cm-focus">
-                  <span className="gs cm-ph" style={{ color: 'rgba(107, 107, 107, 0.7)' }}>
+                  <span className="gs cm-ph" style={{ color: 'rgba(150, 157, 170, 0.78)' }}>
                     Describe a change for the agent…
                   </span>
                   <span
@@ -4384,7 +4370,7 @@ const CommentPage: Page = () => (
                     style={{
                       fontFamily: font.mono,
                       fontSize: u(10.5),
-                      color: 'rgba(107, 107, 107, 0.7)',
+                      color: 'rgba(150, 157, 170, 0.78)',
                     }}
                   >
                     ⌘/ to focus · ⌘↵ to add
@@ -4660,7 +4646,7 @@ const ThemeCard = ({
       gap: 16,
       padding: 16,
       borderRadius: 12,
-      background: '#fff',
+      background: '#1a1e25',
       boxShadow: shadow.window,
       animationDelay: `${delay}s`,
       minHeight: 0,
@@ -4861,7 +4847,7 @@ const KeyCap = ({ className }: { className: string }) => (
       height: 40,
       borderRadius: 8,
       border: `1px solid ${ink.rule}`,
-      background: '#fff',
+      background: '#1a1e25',
       boxShadow: shadow.edge,
       color: ink.soft,
     }}
@@ -4892,7 +4878,7 @@ const MiniTransitionPage = ({
       marginLeft: -150,
       marginTop: -84.5,
       borderRadius: 8,
-      background: '#fff',
+      background: '#1a1e25',
       boxShadow: shadow.window,
       padding: 28,
       boxSizing: 'border-box',
@@ -5199,7 +5185,7 @@ const ExportPage: Page = () => (
             padding: u(4),
             borderRadius: u(6),
             border: `1px solid ${ink.rule}`,
-            background: '#fff',
+            background: '#1a1e25',
             boxShadow: shadow.overlay,
             transformOrigin: 'top right',
             animationDelay: '0.6s',
